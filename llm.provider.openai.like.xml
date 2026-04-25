@@ -1,0 +1,5 @@
+<application>
+  <component name="OpenAILikeLlmProviderSettings">
+    <option name="baseUrl" value="https://openrouter.ai/api/v1" />
+  </component>
+</application>

@@ -1,0 +1,10 @@
+<application>
+  <component name="NextEditFeedbackSurveyState">
+    <option name="disableNotificationShown" value="true" />
+    <option name="sessionsAccepted" value="2" />
+    <option name="sessionsExplicitlyRejected" value="10" />
+    <option name="completionsAccepted" value="2" />
+    <option name="isDisableNotificationShown" value="true" />
+    <option name="explicitlyDisabled" value="true" />
+  </component>
+</application>

@@ -1,0 +1,35 @@
+<application>
+  <component name="Trusted.Paths">
+    <option name="TRUSTED_PROJECT_PATHS">
+      <map>
+        <entry key="C:\Users\KinngH\Desktop\Community" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\Comunity" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\Coumunity" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\MyDemo\MyDemo" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\MyDemo\study" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\Study" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\StudyGroup" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\StudyGroup - 공부" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\StudyGroup - 복사본" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\StudyGroup-S" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\Study\Study" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\cheat-engine-7.5" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\dd" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\demo" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\fc-support" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\ss" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\study" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\새 폴더" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\새 폴더\5sim.php" value="true" />
+        <entry key="C:\Users\KinngH\Desktop\새 폴더\sms.php" value="true" />
+      </map>
+    </option>
+  </component>
+  <component name="Trusted.Paths.Settings">
+    <option name="TRUSTED_PATHS">
+      <list>
+        <option value="C:\Users\KinngH\Desktop" />
+      </list>
+    </option>
+  </component>
+</application>

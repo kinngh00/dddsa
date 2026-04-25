@@ -1,0 +1,7 @@
+<application>
+  <component name="CommonFeedbackSurveyService"><![CDATA[{
+  "feedbackSurveyToNumberNotificationShows": {
+    "next_edit_ondisable_survey": 1
+  }
+}]]></component>
+</application>

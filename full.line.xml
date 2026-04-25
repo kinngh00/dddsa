@@ -1,0 +1,13 @@
+<application>
+  <component name="DownloadModelConsentState">
+    <option name="lastNotificationTimestamps">
+      <map>
+        <entry language="HTML" lastNotificationTimestamp="1773503433802" />
+        <entry language="JAVA" lastNotificationTimestamp="1773464073211" />
+      </map>
+    </option>
+  </component>
+  <component name="MLServerCompletionSettings">
+    <option name="enable" value="false" />
+  </component>
+</application>

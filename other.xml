@@ -1,0 +1,96 @@
+<application>
+  <component name="CodeStyleSchemesUIConfiguration">
+    <option name="RECENT_IMPORT_FILE_LOCATION" value="file:$USER_HOME$/Downloads/intellij-java-google-style.xml" />
+  </component>
+  <component name="FileEditorProviderManager">{}</component>
+  <component name="LangManager">
+    <option name="languageName" value="JAVA" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="12.0" />
+    <option name="presentationModeIdeScale" value="1.75" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "AIHubLogger.lastUsedLicenseType": "ULTIMATE",
+    "ContinueAccountId": "",
+    "ContinueAccountLabel": "",
+    "Drag.Drop.Confirmation": "false",
+    "GradleSupport.showInternalTestNodes": "false",
+    "InstalledPluginsSearchHistory": "Continue: Open Config\nai\na\n/suggested",
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "7",
+    "MarketplacePluginsSearchHistory": "continue\ncontiny\ncontin\nconti\ncon",
+    "NewProjectWizard.generateOnboardingTips": "true",
+    "NextRunPlatformUpdateBuild": "IU-253.32098.37",
+    "NextRunPlatformUpdateSelfBuild": "IU-253.31033.145",
+    "NextRunPlatformUpdateVersion": "2025.3.4",
+    "PluginConfigurable.selectionTab": "1",
+    "RunOnceActivity.MCP settings loaded": "true",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.migration.2025.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.llm.claude.code.byok.migration": "true",
+    "RunOnceActivity.llm.onboarding.window.launcher.v7": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "SettingsSearchHistory": "Continue: Open Config",
+    "WelcomeFeature.SHORT_WELCOME_GUIDE_SHOWN": "true",
+    "ask.about.ctrl.y.shortcut.v2": "true",
+    "build.toolwindow.run.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.동기화.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "build.toolwindow.빌드 출력.selection.state": "com.intellij.build.BuildTreeConsoleView",
+    "com.intellij.ide.projectWizard.generators.JavaNewProjectWizard$Step.selectedStep": "IntelliJ",
+    "com.intellij.ml.llm.core.chat.ui.chat.input.chatModeSelector.new.agent.shown": "true",
+    "com.intellij.openapi.roots.ui.configuration.TabbedModuleEditor.selectedEditor": "소스",
+    "defaultJdkConfigured": "true",
+    "enter_selection_count": "5",
+    "evlsprt.253": "19c0a44b180",
+    "evlsprt3.253": "6",
+    "experimental.ui.on.first.startup": "true",
+    "experimental.ui.used.version": "253.31033.145",
+    "file.gist.reindex.count": "17",
+    "fileTypeChangedCounter": "62",
+    "fontSizeToResetConsole": "13.0",
+    "fontSizeToResetEditor": "13.0",
+    "full.line.logs.sending.asked": "true",
+    "got.it.tooltip.database.cloud.explorer.promo": "1",
+    "got.it.tooltip.settings.sync.in.settings": "1",
+    "got.it.tooltip.speed.search.shown": "1",
+    "got.it.tooltip.trial.state.widget.remained.days.got.it.id": "1",
+    "got.it.tooltip.플러그인 자동 업데이트": "1",
+    "ide.islands.ab3": "true",
+    "installed.kotlin.plugin.version": "253.31033.145-IJ",
+    "jdk.selected.JAVA_MODULE": "21",
+    "llm.installer.auto.activation.executed": "true",
+    "llm.installer.last.toolwindow.state": "AI_ASSISTANT",
+    "llm.third.party.ai.services.acknowledgement.accepted": "true",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "onboarding.generation.number": "2",
+    "previousColorScheme": "_@user_Islands Dark",
+    "project.wizard.group": "SpringInitializr",
+    "registry.to.advanced.settings.migration.build": "IU-253.31033.145",
+    "second.reformat.confirmed.2": "true",
+    "terminal.gen.one.option.visible": "false",
+    "terminal.is.new.user": "true",
+    "trial.state.free.trial.expiration.date": "1772290800000",
+    "trial.state.last.availability.check": "1777129862027",
+    "trial.state.last.availability.state": "true",
+    "trial.state.last.color.state.clicked": "true",
+    "trial.state.last.state": "TRIAL_AVAILABLE",
+    "ts.lib.d.ts.version": "5.9.3"
+  },
+  "keyToStringList": {
+    "AIHubNotificationManager.notifications": [],
+    "AIHubNotificationManager.seenNotifications": [],
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.intellij.database.vfs.DbStorageFileType$Detector",
+      "com.intellij.docker.dockerFile.DockerFileTypeDetector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ],
+    "trial.active.editor.tab.shown.versions": [
+      "IU-2025.3"
+    ]
+  }
+}]]></component>
+</application>

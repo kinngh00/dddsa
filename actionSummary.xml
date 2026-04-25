@@ -1,0 +1,463 @@
+<application>
+  <component name="ActionsLocalSummary">
+    <e n="$Copy">
+      <i c="9" l="1774919932426" />
+    </e>
+    <e n="$Delete">
+      <i c="69" l="1775020548323" />
+    </e>
+    <e n="$Paste">
+      <i c="2" l="1774468159653" />
+    </e>
+    <e n="$Redo">
+      <i c="136" l="1775914517015" />
+    </e>
+    <e n="$SelectAll">
+      <i c="569" l="1777131998215" />
+    </e>
+    <e n="$Undo">
+      <i c="955" l="1777131477623" />
+    </e>
+    <e n="AIAssistant.LLMSettings">
+      <i c="1" l="1773598728931" />
+    </e>
+    <e n="AIAssistant.ToolWindow.HistoryAction">
+      <i c="37" l="1777126419343" />
+    </e>
+    <e n="AIAssistant.ToolWindow.NewChatActionAlt">
+      <i c="17" l="1777126426211" />
+    </e>
+    <e n="AIAssistant.Toolwindow.Scale">
+      <i c="1" l="1773671252499" />
+    </e>
+    <e n="AIAssistantHubPopupAction">
+      <i c="30" l="1777126865401" />
+    </e>
+    <e n="AIHub.RefreshLicense">
+      <i c="1" l="1774242612430" />
+    </e>
+    <e n="AIHub.Settings">
+      <i c="1" l="1776892954132" />
+    </e>
+    <e n="AIIntentionsToolbarActionGroupPopup">
+      <i c="6" l="1774369198960" />
+    </e>
+    <e n="ActivateTerminalToolWindow">
+      <i c="45" l="1777128919700" />
+    </e>
+    <e n="Annotate">
+      <i c="8" l="1773668778513" />
+    </e>
+    <e n="Back">
+      <i c="24" l="1774954677962" />
+    </e>
+    <e n="BraceOrQuoteOut">
+      <i c="1" l="1773866989432" />
+    </e>
+    <e n="CWMHostShowPopupAction">
+      <i c="2" l="1774242601550" />
+    </e>
+    <e n="CloseAllEditors">
+      <i c="46" l="1775008853101" />
+    </e>
+    <e n="CloseAllEditorsButActive">
+      <i c="1" l="1771607043527" />
+    </e>
+    <e n="CloseAllToTheLeft">
+      <i c="1" l="1774273086341" />
+    </e>
+    <e n="CloseAllToTheRight">
+      <i c="1" l="1774198602163" />
+    </e>
+    <e n="CodeCompletion">
+      <i c="3" l="1774919734736" />
+    </e>
+    <e n="CodeFloatingToolbar.GotoNextMenu">
+      <i c="1" l="1774188095016" />
+    </e>
+    <e n="CommentByLineComment">
+      <i c="4" l="1774941277618" />
+    </e>
+    <e n="CopyAbsolutePath">
+      <i c="14" l="1777131726840" />
+    </e>
+    <e n="CopyReference">
+      <i c="1" l="1774043684051" />
+    </e>
+    <e n="CopyReferencePopupGroup">
+      <i c="19" l="1777131724249" />
+    </e>
+    <e n="EditSource">
+      <i c="1" l="1769786716795" />
+    </e>
+    <e n="EditorBackSpace">
+      <i c="25931" l="1777131998825" />
+    </e>
+    <e n="EditorChooseLookupItem">
+      <i c="43" l="1773586463743" />
+    </e>
+    <e n="EditorChooseLookupItemReplace">
+      <i c="1" l="1773560879801" />
+    </e>
+    <e n="EditorCopy">
+      <i c="593" l="1777131992719" />
+    </e>
+    <e n="EditorCut">
+      <i c="64" l="1775457721083" />
+    </e>
+    <e n="EditorDelete">
+      <i c="89" l="1775457728771" />
+    </e>
+    <e n="EditorDown">
+      <i c="4763" l="1777126441914" />
+    </e>
+    <e n="EditorDownWithSelection">
+      <i c="5" l="1774693713253" />
+    </e>
+    <e n="EditorEnter">
+      <i c="5583" l="1777131429263" />
+    </e>
+    <e n="EditorEscape">
+      <i c="64" l="1774953739150" />
+    </e>
+    <e n="EditorIndentSelection">
+      <i c="5" l="1774666517688" />
+    </e>
+    <e n="EditorLeft">
+      <i c="16532" l="1777126356207" />
+    </e>
+    <e n="EditorLeftWithSelection">
+      <i c="5590" l="1775457720374" />
+    </e>
+    <e n="EditorLineEnd">
+      <i c="8" l="1770555531738" />
+    </e>
+    <e n="EditorLineStart">
+      <i c="2" l="1774559674007" />
+    </e>
+    <e n="EditorPageDown">
+      <i c="1" l="1770553941552" />
+    </e>
+    <e n="EditorPageUp">
+      <i c="1" l="1774372591128" />
+    </e>
+    <e n="EditorPaste">
+      <i c="812" l="1777132023169" />
+    </e>
+    <e n="EditorRight">
+      <i c="18311" l="1777126432327" />
+    </e>
+    <e n="EditorRightWithSelection">
+      <i c="1883" l="1775008003115" />
+    </e>
+    <e n="EditorScrollToCenter">
+      <i c="1" l="1774761111693" />
+    </e>
+    <e n="EditorStartNewLine">
+      <i c="1" l="1774499465623" />
+    </e>
+    <e n="EditorTab">
+      <i c="488" l="1775025999227" />
+    </e>
+    <e n="EditorTabsEntryPoint">
+      <i c="1" l="1773466043942" />
+    </e>
+    <e n="EditorToggleInsertState">
+      <i c="8" l="1774374638016" />
+    </e>
+    <e n="EditorUnindentSelection">
+      <i c="1" l="1774658739737" />
+    </e>
+    <e n="EditorUp">
+      <i c="4358" l="1777126355007" />
+    </e>
+    <e n="EditorUpWithSelection">
+      <i c="70" l="1775457718696" />
+    </e>
+    <e n="ExternalSystem.HideProjectRefreshAction">
+      <i c="1" l="1773663416269" />
+    </e>
+    <e n="ExternalSystem.ProjectRefreshAction">
+      <i c="15" l="1774868970353" />
+    </e>
+    <e n="ExternalSystem.RefreshAllProjects">
+      <i c="4" l="1774693437016" />
+    </e>
+    <e n="Find">
+      <i c="5" l="1774240006043" />
+    </e>
+    <e n="Floating.CodeToolbar.Surround">
+      <i c="4" l="1774486384457" />
+    </e>
+    <e n="Forward">
+      <i c="23" l="1774954684101" />
+    </e>
+    <e n="Generate">
+      <i c="11" l="1774919845167" />
+    </e>
+    <e n="GotoDeclaration">
+      <i c="2" l="1774319778976" />
+    </e>
+    <e n="GotoSymbol">
+      <i c="6" l="1774780405508" />
+    </e>
+    <e n="HideActiveWindow">
+      <i c="1" l="1769781784094" />
+    </e>
+    <e n="HideAllWindows">
+      <i c="25" l="1775025254526" />
+    </e>
+    <e n="HideSideWindows">
+      <i c="2" l="1774761108801" />
+    </e>
+    <e n="InsertInlineCompletionAction">
+      <i c="2" l="1773603860891" />
+    </e>
+    <e n="InsertNextEditAction">
+      <i c="1" l="1773613067683" />
+    </e>
+    <e n="Kotlin.NewFile">
+      <i c="1" l="1774303088259" />
+    </e>
+    <e n="MaximizeToolWindow">
+      <i c="4" l="1777128957362" />
+    </e>
+    <e n="NewClass">
+      <i c="323" l="1775025727561" />
+    </e>
+    <e n="NewDir">
+      <i c="294" l="1775022536995" />
+    </e>
+    <e n="NewElement">
+      <i c="643" l="1776522095865" />
+    </e>
+    <e n="NewFile">
+      <i c="20" l="1776113640009" />
+    </e>
+    <e n="NewHtmlFile">
+      <i c="2" l="1773557941926" />
+    </e>
+    <e n="NewProject">
+      <i c="8" l="1774830247136" />
+    </e>
+    <e n="NewPythonFile">
+      <i c="1" l="1776522098118" />
+    </e>
+    <e n="OpenFile">
+      <i c="11" l="1777125220490" />
+    </e>
+    <e n="OverrideFileTypeAction">
+      <i c="1" l="1774209613312" />
+    </e>
+    <e n="ProblemsView.CopyProblemDescription">
+      <i c="4" l="1769787432834" />
+    </e>
+    <e n="ReformatCode">
+      <i c="14" l="1769786691682" />
+    </e>
+    <e n="Register">
+      <i c="1" l="1769780154590" />
+    </e>
+    <e n="RenameElement">
+      <i c="71" l="1775914934658" />
+    </e>
+    <e n="Replace">
+      <i c="2" l="1773604353546" />
+    </e>
+    <e n="Rerun">
+      <i c="20" l="1774043894082" />
+    </e>
+    <e n="Resume">
+      <i c="1" l="1774365815655" />
+    </e>
+    <e n="Run">
+      <i c="27" l="1774040698419" />
+    </e>
+    <e n="SaveDocument">
+      <i c="1309" l="1777131612734" />
+    </e>
+    <e n="SearchEverywhere">
+      <i c="7" l="1777127591395" />
+    </e>
+    <e n="SettingsEntryPoint">
+      <i c="1" l="1773664176563" />
+    </e>
+    <e n="ShowIntentionActions">
+      <i c="567" l="1775013536812" />
+    </e>
+    <e n="ShowPopupMenu">
+      <i c="3" l="1775299246604" />
+    </e>
+    <e n="ShowSettings">
+      <i c="39" l="1777127283825" />
+    </e>
+    <e n="SpeedSearch">
+      <i c="1" l="1774240003248" />
+    </e>
+    <e n="Stop">
+      <i c="7" l="1773559808229" />
+    </e>
+    <e n="Terminal.CopySelectedText">
+      <i c="39" l="1777126855468" />
+    </e>
+    <e n="Terminal.NewTab">
+      <i c="3" l="1774671539909" />
+    </e>
+    <e n="Terminal.Paste">
+      <i c="51" l="1777129674213" />
+    </e>
+    <e n="ToggleLineBreakpoint">
+      <i c="15" l="1774918867641" />
+    </e>
+    <e n="Tree-selectChild">
+      <i c="1" l="1773764959313" />
+    </e>
+    <e n="Tree-selectNext">
+      <i c="45" l="1775006562911" />
+    </e>
+    <e n="Tree-selectParent">
+      <i c="2" l="1774948492532" />
+    </e>
+    <e n="Tree-selectPrevious">
+      <i c="102" l="1775022540199" />
+    </e>
+    <e n="TrialStateWidget">
+      <i c="4" l="1774242600351" />
+    </e>
+    <e n="Vcs.QuickListPopupAction">
+      <i c="1" l="1769786698870" />
+    </e>
+    <e n="WelcomeScreen.CreateNewProject">
+      <i c="4" l="1774691465628" />
+    </e>
+    <e n="WelcomeScreen.OpenProject">
+      <i c="2" l="1773463917537" />
+    </e>
+    <e n="action.AIAssistant.ToolWindow.Chat.Message.AddContext">
+      <i c="2" l="1773599024620" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemeActions$ImportAction">
+      <i c="2" l="1773597395511" />
+    </e>
+    <e n="com.intellij.application.options.schemes.AbstractSchemesPanel$ShowSchemesActionsListAction">
+      <i c="3" l="1773597389275" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.NavigateAction">
+      <i c="1" l="1774210142845" />
+    </e>
+    <e n="com.intellij.codeInsight.daemon.impl.DaemonTooltipWithActionRenderer$addActionsRow$2">
+      <i c="4" l="1774926674798" />
+    </e>
+    <e n="com.intellij.codeInsight.documentation.render.DocRenderer$ToggleRenderingAction">
+      <i c="4" l="1771603994100" />
+    </e>
+    <e n="com.intellij.codeInsight.inline.completion.tooltip.ChangeToCustomInlineCompletionAction">
+      <i c="2" l="1773603738306" />
+    </e>
+    <e n="com.intellij.codeInsight.inline.completion.tooltip.InlineCompletionPopupActionGroup">
+      <i c="3" l="1773603747668" />
+    </e>
+    <e n="com.intellij.execution.lineMarker.LineMarkerActionWrapper">
+      <i c="23" l="1771567969933" />
+    </e>
+    <e n="com.intellij.find.SearchReplaceComponent$CloseAction">
+      <i c="7" l="1774240008202" />
+    </e>
+    <e n="com.intellij.find.editorHeaderActions.NextOccurrenceAction">
+      <i c="9" l="1773604359298" />
+    </e>
+    <e n="com.intellij.ide.actions.BackAction">
+      <i c="1" l="1777131857825" />
+    </e>
+    <e n="com.intellij.ide.actions.ForwardAction">
+      <i c="1" l="1777131858807" />
+    </e>
+    <e n="com.intellij.ide.plugins.PluginManagerMain$3">
+      <i c="1" l="1776113724909" />
+    </e>
+    <e n="com.intellij.ide.startup.importSettings.chooser.productChooser.ExpChooserAction">
+      <i c="1" l="1769780128474" />
+    </e>
+    <e n="com.intellij.ml.llm.agents.acp.settings.AcpOpenAgentRegistrySettingsAction">
+      <i c="2" l="1777131791035" />
+    </e>
+    <e n="com.intellij.ml.llm.core.chat.ui.chat.ScrollPaneFollowButton$1">
+      <i c="1" l="1773598019384" />
+    </e>
+    <e n="com.intellij.ml.llm.core.chat.ui.chat.input.chatModeSelector.AIAssistantChatModeSelectorUI$createModeAction$action$1">
+      <i c="4" l="1773663984462" />
+    </e>
+    <e n="com.intellij.notification.NotificationAction$Simple">
+      <i c="6" l="1773664257933" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.AnActionWrapper">
+      <i c="56" l="1777126575411" />
+    </e>
+    <e n="com.intellij.openapi.actionSystem.impl.MoreActionGroup">
+      <i c="6" l="1774953737882" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$TrafficLightAction">
+      <i c="7" l="1775007455980" />
+    </e>
+    <e n="com.intellij.openapi.editor.impl.EditorMarkupModelImpl$createAction$result$1">
+      <i c="1" l="1775181653471" />
+    </e>
+    <e n="com.intellij.openapi.fileEditor.impl.tabActions.CloseTab">
+      <i c="311" l="1777130770113" />
+    </e>
+    <e n="com.intellij.openapi.project.DumbAwareAction$SimpleDumbAwareAction">
+      <i c="787" l="1777126392950" />
+    </e>
+    <e n="com.intellij.openapi.ui.DialogWrapper$5">
+      <i c="56" l="1775013188902" />
+    </e>
+    <e n="com.intellij.openapi.ui.impl.DialogWrapperPeerImpl$AnCancelAction">
+      <i c="21" l="1775009307674" />
+    </e>
+    <e n="com.intellij.openapi.updateSettings.impl.UpdateSettingsEntryPointActionProvider$2">
+      <i c="1" l="1773664186548" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
+      <i c="126" l="1777131737954" />
+    </e>
+    <e n="com.intellij.openapi.wm.impl.customFrameDecorations.header.toolbar.MainMenuButton$ShowMenuAction">
+      <i c="46" l="1777127280524" />
+    </e>
+    <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
+      <i c="139" l="1777129675009" />
+    </e>
+    <e n="com.intellij.toolWindow.ShowMoreToolWindowsAction">
+      <i c="3" l="1774007655770" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$HideAction">
+      <i c="22" l="1775007461171" />
+    </e>
+    <e n="com.intellij.toolWindow.ToolWindowHeader$ShowOptionsAction">
+      <i c="19" l="1777128975875" />
+    </e>
+    <e n="com.intellij.ui.CommonActionsPanel$AddButton">
+      <i c="1" l="1776116625422" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveDownAction">
+      <i c="75" l="1775009586837" />
+    </e>
+    <e n="com.intellij.ui.ScrollingUtil$ListMoveUpAction">
+      <i c="2" l="1774760409709" />
+    </e>
+    <e n="context.save">
+      <i c="1" l="1769786902931" />
+    </e>
+    <e n="continue.newContinueSession">
+      <i c="16" l="1777131617007" />
+    </e>
+    <e n="continue.openConfigPage">
+      <i c="7" l="1777130994918" />
+    </e>
+    <e n="continue.reloadPage">
+      <i c="4" l="1777131627252" />
+    </e>
+    <e n="continue.viewHistory">
+      <i c="1" l="1777131516896" />
+    </e>
+  </component>
+</application>

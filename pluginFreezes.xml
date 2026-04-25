@@ -1,0 +1,9 @@
+<application>
+  <component name="PluginFreezes">
+    <option name="latestNotificationTime">
+      <map>
+        <entry key="com.intellij.ml.llm" value="2026-04-06T06:12:33.091384300Z" />
+      </map>
+    </option>
+  </component>
+</application>

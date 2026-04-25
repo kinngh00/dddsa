@@ -1,0 +1,7 @@
+<application>
+  <component name="CommandCompletion">
+    <option name="enabled" value="false" />
+    <option name="myEnabled" value="DISABLED" />
+    <option name="showCounts" value="6" />
+  </component>
+</application>
